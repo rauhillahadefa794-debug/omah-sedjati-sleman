@@ -469,6 +469,7 @@ literMenu.forEach(l=>{
   card.innerHTML = `
     <div class="size">${l.size}</div>
     <div class="row"><span class="lbl">Harga Umum</span><span class="val mono">${rupiah(l.umum)}</span></div>
+    <div> </div>
     <a class="order-btn" target="_blank" rel="noopener" href="${waLink("Halo, saya mau pesan kopi literan " + l.size + ". Jumlah: ___")}">Pesan ${l.size}</a>
   `;
   literGrid.appendChild(card);
@@ -511,6 +512,7 @@ async function saveTransactions(){
   }
 }
 
+  
 function renderFinance(){
   const body = document.getElementById("fin-body");
   const empty = document.getElementById("fin-empty");
